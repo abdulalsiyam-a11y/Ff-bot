@@ -1,0 +1,16 @@
+{
+  "package": null,
+  "launch_app": false,
+  "template_dir": "templates",
+  "join_button_template": null,
+  "in_squad_template": null,
+  "confirm_template": null,
+  "chat_roi": null,
+  "match_threshold": 0.85,
+  "poll_interval_s": 1.0,
+  "in_squad_poll_s": 5.0,
+  "after_tap_delay_s": 1.0,
+  "confirm_timeout_s": 5.0,
+  "verify_timeout_s": 10.0,
+  "retry_cooldown_s": 15.0
+}
